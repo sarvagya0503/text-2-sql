@@ -1,0 +1,2 @@
+
+prompt = "analyze salary growth"
